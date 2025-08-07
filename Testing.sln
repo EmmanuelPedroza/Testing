@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BasicMathLib", "BasicMathLib\BasicMathLib.csproj", "{B82B46AE-5011-4FCD-859F-A69EC1BB13D8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BasicMathLibTest", "BasicMathLibTest\BasicMathLibTest.csproj", "{FC97C247-AC1A-45BC-A989-30C9C5DAF21B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B82B46AE-5011-4FCD-859F-A69EC1BB13D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B82B46AE-5011-4FCD-859F-A69EC1BB13D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B82B46AE-5011-4FCD-859F-A69EC1BB13D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B82B46AE-5011-4FCD-859F-A69EC1BB13D8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FC97C247-AC1A-45BC-A989-30C9C5DAF21B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC97C247-AC1A-45BC-A989-30C9C5DAF21B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC97C247-AC1A-45BC-A989-30C9C5DAF21B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC97C247-AC1A-45BC-A989-30C9C5DAF21B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D572ACA9-D35A-469D-895B-E5741B76F308}
+	EndGlobalSection
+EndGlobal
